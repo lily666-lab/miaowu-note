@@ -219,8 +219,7 @@ function App() {
           <div
             className="absolute inset-0 opacity-60"
             style={{
-              backgroundImage:
-                "linear-gradient(180deg, rgba(255,250,241,0.04), rgba(255,248,235,0.78)), url('/bg.jpeg')",
+              backgroundImage: `linear-gradient(180deg, rgba(255,250,241,0.04), rgba(255,248,235,0.78)), url("${import.meta.env.BASE_URL}bg.jpeg")`,
               backgroundPosition: "center 42%",
               backgroundSize: "cover"
             }}
